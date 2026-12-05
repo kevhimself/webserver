@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T12:55:00+00:00",
+ "updated": "2026-12-05T15:55:00+00:00",
  "source": "Home Assistant",
  "latest": {
-  "ts": "2026-12-05T12:55:00+00:00",
+  "ts": "2026-12-05T15:55:00+00:00",
   "date": "2026-12-05",
   "now": {
-   "battery_soc": 89.0,
-   "load_w": 381.0,
-   "import_w": 216.0,
+   "battery_soc": 88.0,
+   "load_w": 466.0,
+   "import_w": 442.0,
    "export_w": 0.0,
-   "solar_w": 161.78,
+   "solar_w": 0.0,
    "battery_w": 0.0,
    "import_rate_p": 26.65,
    "export_rate_p": 11.06
   },
   "today": {
-   "solar_kwh": 0.942,
-   "import_kwh": 12.9,
+   "solar_kwh": 1.093,
+   "import_kwh": 14.3,
    "export_kwh": 0.0,
-   "load_kwh": 5.0,
+   "load_kwh": 6.7,
    "battery_charge_kwh": 8.7,
    "battery_discharge_kwh": 0.0
   },
@@ -605,10 +605,10 @@
   },
   {
    "date": "2026-12-05",
-   "solar_kwh": 0.942,
-   "import_kwh": 12.9,
+   "solar_kwh": 1.093,
+   "import_kwh": 14.3,
    "export_kwh": 0.0,
-   "load_kwh": 5.0,
+   "load_kwh": 6.7,
    "battery_charge_kwh": 8.7,
    "battery_discharge_kwh": 0.0
   }
