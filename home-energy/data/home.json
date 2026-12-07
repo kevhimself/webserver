@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-07T15:55:00+00:00",
+ "updated": "2026-12-07T18:55:00+00:00",
  "source": "Home Assistant",
  "latest": {
-  "ts": "2026-12-07T15:55:00+00:00",
+  "ts": "2026-12-07T18:55:00+00:00",
   "date": "2026-12-07",
   "now": {
-   "battery_soc": 87.0,
-   "load_w": 1042.0,
-   "import_w": 1021.0,
+   "battery_soc": 4.0,
+   "load_w": 296.0,
+   "import_w": 280.0,
    "export_w": 0.0,
    "solar_w": 0.0,
    "battery_w": 0.0,
-   "import_rate_p": 26.65,
-   "export_rate_p": 11.06
+   "import_rate_p": 37.2,
+   "export_rate_p": 30.16
   },
   "today": {
    "solar_kwh": 1.257,
-   "import_kwh": 20.1,
-   "export_kwh": 0.0,
-   "load_kwh": 12.6,
+   "import_kwh": 20.4,
+   "export_kwh": 5.1,
+   "load_kwh": 14.4,
    "battery_charge_kwh": 8.6,
-   "battery_discharge_kwh": 0.0
+   "battery_discharge_kwh": 7.0
   },
   "forecast": {
-   "solar_today_kwh": 0.89,
-   "solar_tomorrow_kwh": 0.93
+   "solar_today_kwh": 1.19,
+   "solar_tomorrow_kwh": 0.96
   },
   "battery_control": {
    "mode": "Control charge & discharge",
-   "status": "Error: Complete run status Freeze chargi"
+   "status": "Hold exporting"
   },
   "yesterday_cost": {
-   "import_gbp": 4.07,
-   "export_gbp": 1.65
+   "import_gbp": 3.88,
+   "export_gbp": 1.67
   }
  },
  "days": [
@@ -624,11 +624,11 @@
   {
    "date": "2026-12-07",
    "solar_kwh": 1.257,
-   "import_kwh": 20.1,
-   "export_kwh": 0.0,
-   "load_kwh": 12.6,
+   "import_kwh": 20.4,
+   "export_kwh": 5.1,
+   "load_kwh": 14.4,
    "battery_charge_kwh": 8.6,
-   "battery_discharge_kwh": 0.0
+   "battery_discharge_kwh": 7.0
   }
  ]
 }
