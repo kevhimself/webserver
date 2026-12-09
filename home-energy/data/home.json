@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T23:58:00+00:00",
+ "updated": "2026-12-09T00:55:00+00:00",
  "source": "Home Assistant",
  "latest": {
-  "ts": "2026-12-08T23:58:00+00:00",
-  "date": "2026-12-08",
+  "ts": "2026-12-09T00:55:00+00:00",
+  "date": "2026-12-09",
   "now": {
    "battery_soc": 4.0,
-   "load_w": 221.0,
-   "import_w": 210.0,
+   "load_w": 225.0,
+   "import_w": 213.0,
    "export_w": 0.0,
    "solar_w": 0.0,
    "battery_w": 0.0,
@@ -15,16 +15,16 @@
    "export_rate_p": 11.06
   },
   "today": {
-   "solar_kwh": 1.222,
-   "import_kwh": 21.5,
-   "export_kwh": 5.9,
-   "load_kwh": 14.6,
-   "battery_charge_kwh": 9.4,
-   "battery_discharge_kwh": 7.8
+   "solar_kwh": 0.0,
+   "import_kwh": 0.2,
+   "export_kwh": 0.0,
+   "load_kwh": 0.2,
+   "battery_charge_kwh": 0.0,
+   "battery_discharge_kwh": 0.0
   },
   "forecast": {
-   "solar_today_kwh": 1.1,
-   "solar_tomorrow_kwh": 0.93
+   "solar_today_kwh": 0.95,
+   "solar_tomorrow_kwh": 1.02
   },
   "battery_control": {
    "mode": "Control charge & discharge",
@@ -638,6 +638,15 @@
    "load_kwh": 14.6,
    "battery_charge_kwh": 9.4,
    "battery_discharge_kwh": 7.8
+  },
+  {
+   "date": "2026-12-09",
+   "solar_kwh": 0.0,
+   "import_kwh": 0.2,
+   "export_kwh": 0.0,
+   "load_kwh": 0.2,
+   "battery_charge_kwh": 0.0,
+   "battery_discharge_kwh": 0.0
   }
  ]
 }
